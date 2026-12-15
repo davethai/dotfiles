@@ -47,6 +47,7 @@ cask "google-chrome"
 cask "brave-browser"
 # terminal / editors / IDEs
 cask "ghostty"
+cask "rex-app"               # Superlogical Rex: terminal multiplexer
 cask "visual-studio-code"
 cask "android-studio"
 cask "temurin@21"            # JDK (JAVA_HOME points here)
