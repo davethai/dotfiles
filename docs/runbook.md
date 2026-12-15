@@ -55,12 +55,10 @@ Know the difference before you prune.
 
 ### Why Homebrew is additive (and stays that way)
 
-Nix/Terraform converge to *exactly* the declared state because **everything**
-lives in one enclosed store. Homebrew has external state Nix didn't — third-party
-taps, transitive dependencies, ad-hoc `brew install`s — and `brew bundle cleanup`
-prunes **every** top-level package you didn't declare, bluntly. (The old
-nix-darwin setup also ran `homebrew.onActivation.cleanup = "none"` for the same
-reason.) So we keep brew additive and never wire cleanup into `chezmoi apply`.
+Homebrew has external state the Brewfile doesn't capture — third-party taps,
+transitive dependencies, ad-hoc `brew install`s — and `brew bundle cleanup`
+prunes **every** top-level package you didn't declare, bluntly. So we keep brew
+additive and never wire cleanup into `chezmoi apply`.
 
 ### Pruning mise (safe)
 ```sh
