@@ -130,8 +130,8 @@ command -v starship     # installed by mise
 mise install -y         # if missing
 exec zsh
 ```
-The prompt requires a Nerd Font in your terminal (Ghostty: set in
-`~/.config/ghostty/config`; Windows Terminal: set the profile font).
+The prompt requires a Nerd Font in your terminal (Rex: set in its
+settings; Windows Terminal: set the profile font).
 
 ### git commit signing fails
 ```sh

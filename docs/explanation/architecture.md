@@ -78,7 +78,7 @@ not an oversight; the operational details live in the
 
 The files you edit by hand (mise, starship, hk) carry schemas, so the editor
 catches typos and invalid keys *before* `apply`. The inherently-untyped files
-(Brewfile, `defaults`, ghostty) are small and validated by their own tools.
+(Brewfile, `defaults`) are small and validated by their own tools.
 Net result: the surface where mistakes are likely is the surface that's typed.
 
 ## The per-project boundary

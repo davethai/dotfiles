@@ -38,7 +38,7 @@ brew "argoproj/tap/kubectl-argo-rollouts"
 brew "infisical/get-cli/infisical"
 
 # ── fonts ───────────────────────────────────────────────────────────
-cask "font-jetbrains-mono-nerd-font"   # Ghostty
+cask "font-jetbrains-mono-nerd-font"   # terminal
 cask "font-fira-code-nerd-font"        # VS Code editor + terminal
 
 # ── GUI casks ───────────────────────────────────────────────────────
@@ -46,8 +46,7 @@ cask "font-fira-code-nerd-font"        # VS Code editor + terminal
 cask "google-chrome"
 cask "brave-browser"
 # terminal / editors / IDEs
-cask "ghostty"
-cask "rex-app"               # Superlogical Rex: terminal multiplexer
+cask "rex-app"               # Superlogical Rex: terminal + multiplexer
 cask "visual-studio-code"
 cask "android-studio"
 cask "temurin@21"            # JDK (JAVA_HOME points here)

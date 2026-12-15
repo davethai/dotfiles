@@ -45,7 +45,7 @@ Every layer owns **exactly one** responsibility, and lives in the tool that is
 | System bootstrap | **apt** | Base libs + zsh on Linux | bootstrap script | WSL/Ubuntu |
 | Shell | **zsh** + **zinit** | Interactive shell, plugins, aliases, keybinds | `~/.zshrc`, `~/.config/zsh/*` | both |
 | Prompt | **starship** | Prompt rendering | `~/.config/starship.toml` | both |
-| Terminal | **ghostty** | Terminal emulator | `~/.config/ghostty/config` | macOS |
+| Terminal | **Rex** | Terminal + multiplexer | `~/.config/rex/init.lua` | macOS |
 | macOS settings | **defaults** + **dockutil** | OS prefs (dark mode, Finder, Dock) + dock contents | `home/.chezmoiscripts/*` | macOS |
 | Git hooks | **hk** | Pre-commit secret scanning | [`hk.pkl`](hk.pkl) | this repo |
 | Per-project tooling | **mise** + **hk** *(in the project)* | Per-repo tool versions & hooks — **not** this repo | each project's own `mise.toml` / `hk.pkl` | per-project |
@@ -82,7 +82,7 @@ Adds, on top of the shared layer:
   Bluetooth + battery-% in the menu bar.
 - **Dock** — [`run_onchange_after_50-dock`](home/.chezmoiscripts/run_onchange_after_50-dock.sh.tmpl)
   rebuilds the Dock from an explicit, ordered app list using `dockutil`.
-- **Terminal** — [Ghostty](home/dot_config/ghostty/config).
+- **Terminal** — [Rex](home/dot_config/rex/init.lua).
 
 Some things stay **imperative** by necessity — see
 [docs/how-to/manual-app-setup.md](docs/how-to/manual-app-setup.md) (Affinity
@@ -126,8 +126,8 @@ in VS Code and accept the [recommended extensions](.vscode/extensions.json).
 | `starship.toml` | `$schema` + Even Better TOML |
 | shell scripts | shellcheck |
 
-Untyped-by-nature files (`Brewfile`, `ghostty/config`, macOS `defaults`) are
-validated by their own tools (`brew bundle`, `ghostty +show-config`, `defaults`).
+Untyped-by-nature files (`Brewfile`, macOS `defaults`) are
+validated by their own tools (`brew bundle`, `defaults`).
 
 ---
 

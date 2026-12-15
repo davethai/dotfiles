@@ -23,7 +23,6 @@
     └── dot_config/              # → ~/.config/
         ├── mise/config.toml     # the cross-platform CLI toolchain
         ├── starship.toml        # prompt
-        ├── ghostty/config       # terminal
         ├── rex/init.lua         # Rex terminal multiplexer: key bindings
         ├── bat/config
         ├── git/{config,config-work,allowed_signers}.tmpl

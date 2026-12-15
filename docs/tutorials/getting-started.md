@@ -35,14 +35,14 @@ You can re-run `chezmoi apply` any time; it's idempotent.
 
 ### Steps
 
-1. Open **Terminal.app** (just for the bootstrap; you'll switch to Ghostty after).
+1. Open **Terminal.app** (just for the bootstrap; you'll switch to Rex after).
 2. Run the one-liner above.
 3. When prompted, accept the **Xcode Command Line Tools** GUI install if it
    appears, then re-run the one-liner.
 4. Answer the git identity prompts.
 5. Wait for `brew bundle` and `mise install` to finish (first run is the slow one).
 6. Restart your shell (`exec zsh`) — you should see the starship prompt.
-7. Open **Ghostty** and make it your default terminal.
+7. Open **Rex** and make it your default terminal.
 
 ### After
 
