@@ -55,7 +55,7 @@ cask "temurin@21"            # JDK (JAVA_HOME points here)
 cask "podman-desktop"
 cask "tableplus"
 cask "claude-code"
-cask "tailscale-app"
+cask "codex"
 cask "herd"                  # Laravel Herd: PHP versions + Composer + nginx + *.test
 # design / media
 cask "affinity"             # unified Photo + Designer + Publisher (v3)
