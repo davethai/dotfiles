@@ -48,7 +48,6 @@ cask "brave-browser"
 # terminal / editors / IDEs
 cask "ghostty"
 cask "visual-studio-code"
-cask "cursor"
 cask "android-studio"
 cask "temurin@21"            # JDK (JAVA_HOME points here)
 # dev / containers
