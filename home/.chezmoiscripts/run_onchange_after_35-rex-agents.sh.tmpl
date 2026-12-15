@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Install Rex's skill and session-start hook into coding agents (Claude Code,
+# Codex, ...) so they know how to drive Rex. `rex skill setup` is idempotent
+# and the skill's content comes from the rex CLI, so nothing here is tracked.
+# Re-runs when the Brewfile changes, which picks up newly installed agents.
+set -euo pipefail
+
+# Brewfile hash: {{ include (joinPath .chezmoi.sourceDir ".." "Brewfile") | sha256sum }}
+
+[[ -x /opt/homebrew/bin/brew ]] && eval "$(/opt/homebrew/bin/brew shellenv)"
+
+if ! command -v rex &>/dev/null; then
+  echo "==> rex not installed; skipping agent setup"
+  exit 0
+fi
+
+echo "==> rex skill setup"
+rex skill setup

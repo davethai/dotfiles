@@ -18,6 +18,7 @@
     │   ├── run_once_before_10-bootstrap.sh.tmpl
     │   ├── run_onchange_after_20-mise.sh.tmpl
     │   ├── run_onchange_after_30-brew.sh.tmpl          (darwin only)
+    │   ├── run_onchange_after_35-rex-agents.sh.tmpl
     │   ├── run_onchange_after_40-macos-defaults.sh.tmpl (darwin only)
     │   └── run_onchange_after_50-dock.sh.tmpl          (darwin only)
     └── dot_config/              # → ~/.config/
@@ -47,8 +48,9 @@
 2. *(files written to `$HOME`)*
 3. `run_onchange_after_20-mise` — `mise install`
 4. `run_onchange_after_30-brew` — `brew bundle` *(macOS)*
-5. `run_onchange_after_40-macos-defaults` — `defaults write` *(macOS)*
-6. `run_onchange_after_50-dock` — `dockutil` *(macOS)*
+5. `run_onchange_after_35-rex-agents` — `rex skill setup` (agent skill + hook)
+6. `run_onchange_after_40-macos-defaults` — `defaults write` *(macOS)*
+7. `run_onchange_after_50-dock` — `dockutil` *(macOS)*
 
 `run_onchange` scripts that depend on an external file (Brewfile, mise config)
 embed that file's `sha256sum` in a comment, so editing the file re-triggers the
