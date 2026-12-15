@@ -1,0 +1,3 @@
+-- Rex configuration: https://www.superlogical.com/rex/docs/
+-- Key bindings only. Theme and font are set in Rex's Settings.
+-- cmd+k keeps Rex's default: the session picker.
