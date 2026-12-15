@@ -1,3 +1,9 @@
 # Host entries for this machine's own servers live in ~/.ssh/config.d/,
 # which isn't tracked, so their addresses and usernames stay out of this repo.
 Include ~/.ssh/config.d/*
+
+# Keep GitHub connections alive through long-running local git hooks
+# (e.g. a slow pre-push), so the push doesn't drop mid-hook.
+Host github.com
+  ServerAliveInterval 30
+  ServerAliveCountMax 20
