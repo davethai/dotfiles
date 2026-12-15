@@ -10,7 +10,6 @@
 │   ├── extensions.json
 │   └── settings.json
 ├── .github/workflows/           # CI (trufflehog secret scan)
-├── vscode/icons/                # custom VS Code folder-icon assets (manual install)
 ├── docs/                        # Diátaxis documentation (see below)
 └── home/                        # chezmoi source root (everything here → $HOME)
     ├── .chezmoi.toml.tmpl       # init prompts → ~/.config/chezmoi/chezmoi.toml
@@ -25,6 +24,7 @@
         ├── mise/config.toml     # the cross-platform CLI toolchain
         ├── starship.toml        # prompt
         ├── ghostty/config       # terminal
+        ├── rex/init.lua         # Rex terminal multiplexer: key bindings
         ├── bat/config
         ├── git/{config,config-work,allowed_signers}.tmpl
         └── zsh/{env,history,comp,binds,fzf,aliases}.zsh

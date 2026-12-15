@@ -34,11 +34,3 @@ already installed). On a genuinely fresh machine, uncomment them before
 mas "Kindle",    id: 602584613
 mas "Logic Pro", id: 634148309
 ```
-
-## VS Code custom folder icons
-
-This repo ships custom folder icons under `vscode/icons/`. To use them:
-
-```sh
-cp -r ~/.local/share/chezmoi/vscode/icons ~/.vscode/extensions/
-```
