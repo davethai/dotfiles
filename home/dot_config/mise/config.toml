@@ -8,7 +8,7 @@
 [tools]
 # ── languages / runtimes ────────────────────────────────────────────
 node   = "lts"
-python = "3.14"
+python = "3.15"
 uv     = "latest"   # python package/runtime manager
 # php + composer via Laravel Herd on macOS — see Brewfile + docs/how-to/php-laravel.md
 
