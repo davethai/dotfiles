@@ -37,3 +37,4 @@ delta   = "latest"   # git diff pager (wired into ~/.config/git/config)
 [settings]
 # Trust this config without an interactive prompt on first run.
 experimental = true
+self_update.auto = true
